@@ -1,0 +1,10 @@
+{
+  "name": "Truth or Trap Grid",
+  "description": "A sophisticated logic deduction game where truth and deception are your only clues. Identify safe tiles and avoid traps by decoding grid statements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Deduction Logic",
+    "Interactive Grid System",
+    "Animated UI Transitions"
+  ]
+}
